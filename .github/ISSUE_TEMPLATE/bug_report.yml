@@ -1,0 +1,70 @@
+name: Bug 反馈
+description: 胶囊显示不对、动画抖动、通知或歌词不工作
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈。这个项目对不同 ROM 的差异比较敏感，机型与截图能省掉很多来回。
+
+  - type: input
+    id: device
+    attributes:
+      label: 机型
+      placeholder: 例如 学而思 TALIH-BK1 / Pixel 7 / 小米 13
+    validations:
+      required: true
+
+  - type: input
+    id: android
+    attributes:
+      label: Android 版本与 ROM
+      placeholder: 例如 Android 13 / MIUI 14 / One UI 6
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: SmartIsland 版本
+      placeholder: 例如 1.8.0（APK 文件名里也有）
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      placeholder: |
+        1. 打开音乐 App 播放…
+        2. 点击胶囊…
+        3. 看到…
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: 期望 vs 实际
+      placeholder: 期望胶囊居中，实际收回时向左跳了约 20px
+    validations:
+      required: true
+
+  - type: textarea
+    id: media
+    attributes:
+      label: 截图 / 录屏
+      description: 直接拖进来即可；涉及偏移的请注明屏幕分辨率与 dpi
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: 自查
+      options:
+        - label: 已确认无障碍服务与通知使用权都在运行
+          required: true
+        - label: 已尝试重启应用（或在设置里关掉再打开常驻）
+          required: false

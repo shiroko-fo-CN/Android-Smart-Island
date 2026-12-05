@@ -1,0 +1,48 @@
+name: 功能建议
+description: 想要一种新的卡片、新的交互，或对现有观感的调整
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        先描述场景，再谈实现。「什么情况下觉得缺了什么」比「加一个 XX 按钮」更有用。
+
+  - type: textarea
+    id: scene
+    attributes:
+      label: 使用场景
+      placeholder: 骑车时想切歌，但现在必须展开卡片才能按到下一首…
+    validations:
+      required: true
+
+  - type: textarea
+    id: idea
+    attributes:
+      label: 你希望它怎么表现
+      description: 有参考图或竞品截图更好
+    validations:
+      required: true
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: 涉及范围
+      options:
+        - 音乐 / 歌词
+        - 通知
+        - 充电 / 电量
+        - 计时器 / 快捷面板
+        - 外观 / 动画
+        - 设置项
+        - 其他
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: constraints
+    attributes:
+      label: 约束确认
+      options:
+        - label: 这个功能不需要 root / Hook / 新增敏感权限
+          required: false

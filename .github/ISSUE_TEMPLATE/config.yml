@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 使用问题 / 折腾记录
+    url: https://github.com/your-name/SmartIsland/discussions
+    about: 安装、机型适配、Shizuku 配置这类问题，发到 Discussions 更容易被搜到
